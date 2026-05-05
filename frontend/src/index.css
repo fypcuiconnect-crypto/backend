@@ -1,0 +1,28 @@
+@import 'tailwindcss';
+
+@theme {
+  /* Official seal palette */
+  --color-comsats-purple: #4b2e83;
+  --color-comsats-blue: #005eb8;
+  --color-chat-canvas: #f7f7f8;
+  --color-chat-sidebar: #f4f4f5;
+}
+
+@layer base {
+  body {
+    @apply m-0 min-h-screen antialiased bg-white text-slate-900;
+    font-family:
+      ui-sans-serif,
+      system-ui,
+      -apple-system,
+      'Segoe UI',
+      Roboto,
+      'Helvetica Neue',
+      Arial,
+      sans-serif;
+  }
+
+  #root {
+    @apply min-h-dvh bg-white;
+  }
+}

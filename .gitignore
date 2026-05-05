@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Built at runtime from CSVs (HF Hub rejects committing large binaries)
+faiss_kb/*.faiss
+faiss_kb/*.pkl

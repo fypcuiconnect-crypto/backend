@@ -1,0 +1,29 @@
+# CPU-only PyTorch wheels (avoids CUDA). transformers has no separate CPU wheel—it runs on CPU via this torch.
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# PyTorch, faiss-cpu, and related wheels are built against NumPy 1.x; NumPy 2 breaks imports (_ARRAY_API).
+numpy>=1.26.4,<2
+
+pymongo==4.9.2
+groq>=0.30.0,<1.0.0
+google-genai>=1.0.0
+faiss-cpu==1.7.4
+torch==2.1.1
+torchvision==0.16.1
+transformers==4.43.4
+Pillow==10.4.0
+fastapi==0.112.0
+python-multipart>=0.0.9
+uvicorn==0.30.5
+pydantic==2.8.2
+deep-translator
+langdetect
+langchain-groq==0.3.8
+langchain_community
+langchain
+sentence_transformers
+passlib[bcrypt]==1.7.4
+# passlib 1.7.4 breaks with bcrypt>=4.1 (about/version API + 72-byte checks during init)
+bcrypt>=4.0.1,<4.1
+python-jose[cryptography]==3.3.0
+email-validator>=2.0.0
